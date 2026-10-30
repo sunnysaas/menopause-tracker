@@ -132,7 +132,7 @@
     <header>
       <div class="eyebrow">Menopause Tracker - MenoLog</div>
       <h1>Privacy Policy</h1>
-      <p class="effective-date">Effective date: October 5, 2026</p>
+      <p class="effective-date">Effective date: October 30, 2026</p>
     </header>
 
     <article class="card">
@@ -176,15 +176,32 @@
       <p>
         MenoLog does not create an online account, upload health records to
         developer-operated servers, or provide automatic iCloud
-        synchronization. Local recovery backups may be kept on your device
-        to help restore app records.
+        synchronization. MenoLog keeps up to ten local recovery backups
+        on your device to help restore app records. These recovery files
+        are not the same as the encrypted portable backups you choose to export.
       </p>
 
       <p>
-        Apple's device backups, restores, and any Apple Health synchronization
-        are separate system services governed by your settings and Apple's
-        privacy practices. App data may be included in device backups
-        according to those settings.
+        Starting with version 2.1, MenoLog marks its health-record storage
+        for exclusion from automatic device backups. This includes the
+        app and shared-container databases and their supporting files,
+        local recovery copies, legacy health-record files, preferences,
+        and derived widget snapshots. MenoLog does not use iCloud or CloudKit
+        to synchronize these records. Because these local records are
+        excluded, do not rely on an automatic device backup to recover them
+        after loss, replacement, or erasure of your device. Use the app's
+        encrypted portable-backup feature if you want a separate copy.
+      </p>
+
+      <p>
+        Versions before 2.1 may include app data in device backups. This
+        exclusion does not remove information from backups made by older
+        app versions. Manage those backups in Apple's system settings.
+        Apple's own Health synchronization and backups are separate services
+        governed by your settings and Apple's privacy practices. Files you
+        deliberately export to Files, iCloud Drive, or another destination
+        are governed by that destination; the app's storage exclusion does
+        not control those copies.
       </p>
 
       <h2>3. Optional Apple Health access</h2>
@@ -279,11 +296,18 @@
       </p>
 
       <p>
-        The app's sensitive-detail setting can replace medication details
-        with neutral text in supported notifications and widgets. You can
-        also remove widgets and manage notification previews in iOS
-        Settings. Privacy Lock protects access inside the app; it does not
-        secure files you export or every system surface outside the app.
+        In version 2.1 and later, notification titles and messages use neutral
+        text instead of medication names, doses, symptom details, or your
+        reminder notes. Open MenoLog to see the details. Earlier versions
+        may show more information, depending on your privacy settings.
+      </p>
+
+      <p>
+        The sensitive-widget-detail setting can hide medication information
+        in widgets. You can also remove widgets and manage notification
+        previews in iOS Settings. Privacy Lock protects access inside the
+        app; it does not secure files you export or every system surface
+        outside the app.
       </p>
 
       <h2>7. App Store purchases</h2>
@@ -301,6 +325,14 @@
            target="_blank" rel="noopener noreferrer">
           Apple's Privacy Policy
         </a>.
+      </p>
+
+      <p>
+        If you choose to rate the app, Apple's native review interface or
+        App Store page handles that interaction. MenoLog keeps local request
+        dates and onboarding/launch state to avoid inappropriate or repeated
+        interruptions. These records do not tell us whether you submitted a
+        rating, and your health entries are not included in a review request.
       </p>
 
       <h2>8. Exports, portable backups, and sharing</h2>
